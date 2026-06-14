@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Результаты поиска</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo"> Праздник в каждый дом</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="index.html#promos">Акции</a></li>
+                <li><a href="index.html#search">Поиск</a></li>
+                <li><a href="booking.html">Бронирование</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+        <h2> Результаты поиска</h2>
+        
+        <div class="info-box" id="searchInfo">
+            <p><b>Регион:</b> <span id="infoRegion">-</span></p>
+            <p><b>Дата:</b> <span id="infoDate">-</span></p>
+            <p><b>Гостей:</b> <span id="infoGuests">-</span></p>
+        </div>
+
+        <!-- Локация 1 -->
+        <div class="location-card">
+            <div class="location-info">
+                <h3> Сказочный замок</h3>
+                <p><b>Регион:</b> Кызыл Туристический центр «Азас»,</p>
+                <p><b>Адрес:</b> ул. Ленина, 5</p>
+                <p><b>Дата:</b> 15.06.2026</p>
+                <p><b>Вместимость:</b> до 50 чел.</p>
+            </div>
+            <div>
+                <span class="badge">Свободно зон: 5</span>
+                <br><br>
+                <a href="seat.html?location=skazka" class="btn">Выбрать зону →</a>
+            </div>
+        </div>
+
+        <!-- Локация 2 -->
+        <div class="location-card">
+            <div class="location-info">
+                <h3> Весёлая ферма</h3>
+                <p><b>Регион:</b> Красноярский край Парк-отель «Чайка»</p>
+                <p><b>Адрес:</b> Пионерская долина, 5</p>
+                <p><b>Дата:</b> 29.06.2026</p>
+                <p><b>Вместимость:</b> до 40 чел.</p>
+            </div>
+            <div>
+                <span class="badge">Свободно зон: 3</span>
+                <br><br>
+                <a href="seat.html?location=ferma" class="btn">Выбрать зону →</a>
+            </div>
+        </div>
+
+        <!-- Локация 3 -->
+        <div class="location-card">
+            <div class="location-info">
+                <h3> Космическое приключение</h3>
+                <p><b>Регион:</b> Алтайски край Туристическая база «Озеро Красилово»</p>
+                <p><b>Адрес:</b>с. Озеро-Красилово, ул. Пушкина д. 1 </p>
+                <p><b>Дата:</b> 24.06.2026</p>
+                <p><b>Вместимость:</b> до 50 чел.</p>
+            </div>
+            <div>
+                <span class="badge">Свободно зон: 7</span>
+                <br><br>
+                <a href="seat.html?location=cosmos" class="btn">Выбрать зону →</a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="index.html" class="btn btn-gray">← Назад</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3> Контакты</h3>
+                <p><a href="tel:88002223535">8 (800) 222-35-35</a></p>
+            </div>
+            <div>
+                <h3>Навигация</h3>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="index.html#promos">Акции</a></li>
+                    <li><a href="index.html#search">Поиск</a></li>
+                    <li><a href="booking.html">Бронирование</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Праздник в каждый дом</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+// Показываем параметры поиска
+var params = new URLSearchParams(window.location.search);
+var regions = {kyzyl:'Кызыл', moscow:'Москва', spb:'СПб'};
+
+if (params.get('region')) document.getElementById('infoRegion').textContent = regions[params.get('region')] || params.get('region');
+if (params.get('date')) document.getElementById('infoDate').textContent = params.get('date');
+if (params.get('adults')) {
+    var a = params.get('adults'), k = params.get('kids');
+    document.getElementById('infoGuests').textContent = a + ' взр. + ' + k + ' дет. = ' + (parseInt(a)+parseInt(k));
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Праздник в каждый дом</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo"> <img src="img/звезда3.png" alt="Акция 1" style="width: 10%; border-radius: 0px;">
+   Праздник в каждый дом</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="#promos">Акции</a></li>
+                <li><a href="#search">Поиск</a></li>
+                <li><a href="booking.html">Бронирование</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- О компании -->
+<section>
+    <div class="container">
+        <h2>О компании</h2>
+        <div class="about-grid">
+            <div class="about-box">
+                <h3> Наша цель</h3>
+                <p>Сделать праздничные дни незабываемыми для детей и их родителей.</p>
+            </div>
+            <div class="about-box">
+                <h3> Наш девиз</h3>
+                <p><b>«Подарим волшебство для Ваших детей!»</b></p>
+            </div>
+            <div class="about-box">
+                <h3> Отзывы</h3>
+                <div class="about-box">
+    <div class="reviews-container">
+        <div class="review">
+            <h3>Александра 23 августа, 2021 год</h3>
+            <small>Долго выбирала между программами трансформеров между разными агентствами. У вау праздник оказалась самая высокая цена, которая сначала отпугнула, но потом пообщавшись с менеджером мне рассказали отличия программ.
+Скажу честно до последнего переживала, понравится ли ребенку, но результат превзошел ожидания.
+Это действительно стоит того. Ни капли не пожалела, что заказала аниматоров именно в этой организации.
+Рекомендую!
+</small>
+        </div>
+        <div class="review">
+            <img src="img/Рисунок1.jpg" alt="Акция 1" style="width: 10%; border-radius: 0px;"><h3>Елена 23 декабря, 2020 год</h3>
+            <small>Хочу выразить благодарность Вау праздник. Ребята молодцы, все организовано от и до. Всегда на связи, ни одно сообщение не осталось без внимания. Аниматоры зажигалки! Спасибо вам большое!
+Достоинства:
+1.	Все как обещали
+2.	всегда на связи
+Недостатки:
+1.	Цена немного выше чем у конккурентов
+</small>
+        </div>
+        <div class="review">
+            <h3>Диана Таргарян 11.07.2019</h3>
+            <small>Добрый день, Яркий праздник! От имени всех родителей и выпускников детского сада хочу поблагодарить за хорошую организацию нашего праздника. Работа коллектива четкая и слаженная! Банкетный зал порадовал вкусным меню и интерьером. Всем очень понравилось, было весело. Программа получилась настолько увлекательной, что за столом посидеть было некогда)))). Впечатления остались самые позитивные и незабываемые. Спасибо. Желаем Вашему коллективу новых творческих успехов и интересных идей. позитивные и незабываемые. </small>
+        </div>
+
+        <div class="review">
+            <h3>АНОНИМ</h3>
+            <small>
+ Хорошо!
+Правда очень хороший праздник, организация праздника удалась, цены и ассортимент очень радуют!
+</small>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Алгоритм -->
+<section>
+    <div class="container">
+        <h2>Как забронировать?</h2>
+        <div class="steps">
+            <div>
+                <div class="step-num">1</div>
+                <h3>Выберите дату</h3>
+                <p>Укажите удобную дату</p>
+            </div>
+            <div>
+                <div class="step-num">2</div>
+                <h3>Количество гостей</h3>
+                <p>Взрослые и дети</p>
+            </div>
+            <div>
+                <div class="step-num">3</div>
+                <h3>Выберите локацию</h3>
+                <p>Подберите место</p>
+            </div>
+            <div>
+                <div class="step-num">4</div>
+                <h3>Оформите заказ</h3>
+                <p>Забронируйте зону</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Поиск -->
+<section id="search">
+    <div class="container">
+        <h2> Поиск локации</h2>
+        <form action="search.html" method="get" class="form-grid" id="searchForm">
+            <div>
+                <label>Регион:</label>
+                <select name="region" required>
+                    <option value="">-- Выберите --</option>
+                    <option value="kyzyl">Республика Тыва</option>
+                    <option value="moscow">Красноярский край</option>
+                    <option value="spb">Алтайский край</option>
+                </select>
+            </div>
+            <div>
+                <label>Дата:</label>
+                <input type="date" name="date" required>
+            </div>
+            <div>
+                <label>Взрослых:</label>
+                <input type="number" name="adults" min="1" max="50" value="2" required>
+            </div>
+            <div>
+                <label>Детей:</label>
+                <input type="number" name="kids" min="0" max="50" value="1" required>
+            </div>
+            <div style="grid-column: 1/-1; text-align: center;">
+                <button type="submit" class="btn">Найти</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!-- Акции -->
+<section id="promos">
+    <div class="container">
+        <h2> Акции</h2>
+        <div class="promos">
+            <div class="promo">
+                <div class="promo-img"></div>
+                <h3>Карапуз</h3>
+                <p>	Аниматор (любой персонаж)
+	Торжественное поздравление
+	Тематическая программа
+	Музыкальное сопровождение
+</p>
+                <button class="btn" onclick="alert('1 часдо 10 детей Цена: 2700 руб. 2 аниматор 2200 руб. 5000 руб')">Подробнее</button>
+            </div>
+            <div class="promo">
+                <div class="promo-img"></div>
+                <h3>Игровой праздник</h3>
+                <p>	Аниматор (персонаж на выбор)
+	Торжественное поздравление
+	Игры, конкурсы
+	Фотосессия с героем
+	Музыкальное сопровождение
+	Делаем лучших друзей из шариков
+</p>
+                <button class="btn" onclick="alert('1 час до 10 детей Цена: 3200 руб. 2 аниматор 2200 руб. 5000 руб')">Подробнее</button>
+            </div>
+            <div class="promo">
+                <div class="promo-img"></div>
+                <h3>Фонтан счастья</h3>
+                <p>	Аниматор (любой персонаж)
+	Торжественное поздравление
+	Тысяча мыльных пузырей
+	Тематическая программа
+	Музыкальное сопровождение
+</p>
+                <button class="btn" onclick="alert('1 час до 10 детей Цена: 3900 руб. 2 аниматор 2200 руб. 5000 руб')">Подробнее</button>
+            </div>
+
+            <div class="promo">
+                <div class="promo-img"></div>
+                <h3>Озорник</h3>
+                <p>
+                    Аниматор (любой персонаж)
+	Незабываемое приключение
+	Пиньята с конфетками	
+    Игрушки из шариков
+	Музыкальное сопровождение
+	Торжественное завершение праздника
+
+</p>
+                <button class="btn" onclick="alert('1 час до 10 детей Цена: 4900 руб. 2 аниматор 2200 руб 5000 руб')">Подробнее</button>
+            </div>
+
+            <div class="promo">
+                <div class="promo-img"></div>
+                <h3>ГОТОВЫЙ ПАКЕТ УСЛУГ</h3>
+                <h3>УДАЧНЫЙ</h3>
+                <p>
+    1 час театрализованного действия 1 аниматора (любой костюм на выбор)
+Аквагрим и фигурки из шаров всем детям
+Игры, конкурсы, поздравления
+Миниквест с поиском подарка по зашифрованым подсказкам
+Шар сюрприз
+
+
+</p>
+                <button class="btn" onclick="alert('1,5 часа до 10 детей 6800 руб. 9500 руб')">Подробнее</button>
+            </div>
+
+              <div class="promo">
+                <div class="promo-img"></div>
+                <h3>ГОТОВЫЙ ПАКЕТ УСЛУГ</h3>
+                <h3>ОПТИМАЛЬНЫЙ</h3>
+                <p>
+ХИТ
+1 час театрализованного действия 1 аниматора (любой костюм на выбор), бонус - фокусы бесплатно.
+Музыкальное сопровождение
+Аквагрим и фигурки из шаров всем детям
+Мыльные пузыри «Летающее волшебство» - необычные фокусы с мыльными пузырями, погружение всех детей в пузырь, интерактивная часть. (Возможна работа аниматора от 1го до 3х и более часов)
+
+</p>
+                <button class="btn" onclick="alert('1 час 40 мин. до 10 детей 7300 руб. 8000 руб.')">Подробнее</button>
+            </div>
+
+                      <div class="promo">
+                <div class="promo-img"></div>
+                <h3>ГОТОВЫЙ ПАКЕТ УСЛУГ</h3>
+                <h3>ВЕСЕЛЬЕ МАЛЫШАМ</h3>
+                <p>
+Интерактивное действие 1 клоун или персонаж (посмотрите программы на выбор), 1 час
+Музыкальное сопровождение
+Фигурные шары и аквагрим всем детям
+Игры, конкурсы, поздравления
+Мыльные пузыри или бумажная пати 40 минут
+Фокусы: с ежиком, черепашкой, кроликом и морскими свинками и другие фокусы - 40 минут. Возможны другие варианты животных
+Шар сюрприз в подарок
+
+</p>
+                <button class="btn" onclick="alert('Продолжительность программы: от 2ч 10 мин. 15 000 руб. 18 000 руб. 9 500 руб.')">Подробнее</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Подписка -->
+<section>
+    <div class="container">
+        <h2> Подписка на акции</h2>
+        <form class="subscribe-form" onsubmit="alert('Вы подписались!'); return false;">
+            <input type="email" placeholder="Ваш Email" required>
+            <button type="submit" class="btn">Подписаться</button>
+        </form>
+    </div>
+</section>
+
+<!-- Подвал -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3> Контакты</h3>
+                <p><a href="tel:88002223535">8 (800) 222-35-35</a></p>
+            </div>
+            <div>
+                <h3>Навигация</h3>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="#promos">Акции</a></li>
+                    <li><a href="#search">Поиск</a></li>
+                    <li><a href="booking.html">Бронирование</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Праздник в каждый дом</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+// Проверка формы поиска
+document.getElementById('searchForm').addEventListener('submit', function(e) {
+    var adults = parseInt(document.querySelector('[name=adults]').value);
+    var kids = parseInt(document.querySelector('[name=kids]').value);
+    if (adults + kids > 50) {
+        e.preventDefault();
+        alert('Не более 50 человек суммарно!');
+    }
+});
+</script>
+
+</body>
+</html>

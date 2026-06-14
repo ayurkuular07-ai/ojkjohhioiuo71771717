@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Выбор зоны</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo"> Праздник в каждый дом</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="index.html#promos">Акции</a></li>
+                <li><a href="index.html#search">Поиск</a></li>
+                <li><a href="booking.html">Бронирование</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+        <h2> Выберите зону</h2>
+        
+        <div class="info-box">
+            <h3>Кызыл Туристический центр «Азас»</h3>
+            <p><b>Адрес:</b> ул. Ленина, 5</p>
+            <p><b>Дата:</b> 15.06.2026</p>
+        </div>
+
+        <div class="legend">
+            <div class="legend-item"><div class="legend-box legend-free"></div>Свободно</div>
+            <div class="legend-item"><div class="legend-box legend-taken"></div>Занято</div>
+            <div class="legend-item"><div class="legend-box legend-selected"></div>Выбрано</div>
+        </div>
+
+        <div class="zones">
+            <div class="zone free" data-price="5000" onclick="selectZone(this)">
+                <b>Зона 1</b><br>5000 ₽<br><small>до 10 чел.</small>
+            </div>
+            <div class="zone free" data-price="5000" onclick="selectZone(this)">
+                <b>Зона 2</b><br>5000 ₽<br><small>до 10 чел.</small>
+            </div>
+            <div class="zone taken">
+                <b>Зона 3</b><br>Занята
+            </div>
+            <div class="zone free" data-price="7000" onclick="selectZone(this)">
+                <b>Зона 4</b><br>7000 ₽<br><small>до 15 чел.</small>
+            </div>
+            <div class="zone free" data-price="6000" onclick="selectZone(this)">
+                <b>Зона 5</b><br>6000 ₽<br><small>до 12 чел.</small>
+            </div>
+            <div class="zone free" data-price="8000" onclick="selectZone(this)">
+                <b>VIP</b><br>8000 ₽<br><small>до 20 чел.</small>
+            </div>
+        </div>
+
+        <div id="selectedInfo" style="display:none; margin-top: 30px;">
+            <div class="info-box">
+                <h3>✅ Выбрана зона</h3>
+                <p><b>Стоимость:</b> <span id="selPrice">0</span> ₽</p>
+            </div>
+            <div style="text-align: center;">
+                <a href="booking.html" class="btn">Перейти к бронированию →</a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <a href="search.html" class="btn btn-gray">← Назад</a>
+        </div>
+    </div>
+</section>
+
+
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3> Контакты</h3>
+                <p><a href="tel:88002223535">8 (800) 222-35-35</a></p>
+            </div>
+            <div>
+                <h3>Навигация</h3>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="index.html#promos">Акции</a></li>
+                    <li><a href="index.html#search">Поиск</a></li>
+                    <li><a href="booking.html">Бронирование</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2023 Праздник в каждый дом</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+function selectZone(el) {
+    if (el.classList.contains('taken')) return;
+    
+    // Убираем выделение со всех
+    document.querySelectorAll('.zone').forEach(z => z.classList.remove('selected'));
+    
+    // Выделяем выбранную
+    el.classList.add('selected');
+    
+    // Показываем информацию
+    var price = el.getAttribute('data-price');
+    document.getElementById('selPrice').textContent = price;
+    document.getElementById('selectedInfo').style.display = 'block';
+    
+    // Сохраняем цену
+    sessionStorage.setItem('zonePrice', price);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Бронирование</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo"> Праздник в каждый дом</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="index.html#promos">Акции</a></li>
+                <li><a href="index.html#search">Поиск</a></li>
+                <li><a href="booking.html">Бронирование</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section>
+    <div class="container">
+        <h2> Оформление заказа</h2>
+        
+        <form id="bookingForm" onsubmit="return submitBooking(event)">
+            
+            <!-- Данные заказа -->
+            <div class="info-box">
+                <h3> Данные заказа</h3>
+                <p><b>Регион:</b> Туристический центр «Азас», Республика Тыва, с.Тоора-Хем,</p>
+                <p><b>Адрес:</b> ул Ленина 5</p>
+                <p><b>Дата:</b> 20.06.2026</p>
+                <p><b>Гостей:</b> 10 человек</p>
+                <p><b>Стоимость зоны:</b> <span id="basePrice">5000</span> ₽</p>
+                <p>
+                 Шатёр — 2 шт.
+Вместимость — до 50 чел
+4000 р/сутки</p>
+
+<p>Летний домик — 5 шт
+Вместимость — до 10 чел
+5000 р/сутки</p>
+
+<p>Беседка — 10 шт
+Вместимость — до 15 чел
+2000 р/сутки</p>
+
+<p>Бассейн с зоной отдыха и летним домиком 1 шт
+Вместимость — до 15 чел
+2000 р/сутки</p>
+
+<p>Игровая площадка 1 шт
+Вместимость — до 10 чел
+300 р/час за 1 посетителя
+  
+                </p>
+            </div>
+
+                        <div class="info-box">
+                <h3> Данные заказа</h3>
+                <p><b>Регион:</b> Парк-отель «Чайка», Ачинский район, с. Ключи,</p>
+                <p><b>Адрес:</b> Пионерская долина, 5</p>
+                <p><b>Дата:</b> 20.06.2026</p>
+                <p><b>Гостей:</b> 20 человек</p>
+                <p><b>Стоимость зоны:</b> <span id="basePrice">5000</span> ₽</p>
+            </div>
+            <p>
+            Шатёр — 2 шт.
+Вместимость — до 50 чел
+5000 р/сутки</p>
+
+<p>Летний домик — 5 шт
+Вместимость — до 10 чел
+5000 р/сутки</p>
+
+<p>Беседка — 10 шт
+Вместимость — до 15 чел
+2000 р/сутки</p>
+
+<p>Бассейн с зоной отдыха и летним домиком 1 шт
+Вместимость — до 15 чел
+2000 р/сутки</p>
+
+<p>Игровая площадка 1 шт
+Вместимость — до 10 чел
+300 р/час за 1 посетителя
+            </p>
+
+                       <div class="info-box">
+                <h3> Данные заказа</h3>
+                <p><b>Регион:</b>Туристическая база «Озеро Красилово», Косихинский район,</p>
+                <p><b>Адрес:</b>с. Озеро-Красилово, ул. Пушкина д. 1 </p>
+                <p><b>Дата:</b> 20.06.2026</p>
+                <p><b>Гостей:</b> 50 человек</p>
+                <p><b>Стоимость зоны:</b> <span id="basePrice">5000</span> ₽</p>
+                <p>
+                    Шатёр — 2 шт.
+Вместимость — до 50 чел
+5000 р/сутки</p>
+
+<p> домик — 5 шт
+Вместимость — до 10 чел
+5000 р/сутки</p>
+
+<p>Беседка — 10 шт
+Вместимость — до 15 чел
+2000 р/сутки</p>
+
+<p>Игровая комната 1 шт
+Вместимость — до 10 чел
+300 р/час за 1 посетителя</p>
+
+<p>Спортивная площадка 1 шт
+Вместимость — до 15 чел
+200 р/час за 1 посетителя
+</p>
+            </div>
+
+            <!-- Доп. услуги -->
+            <div class="info-box">
+                <h3> Дополнительные услуги</h3>
+                <div class="services">
+                    <label>
+                        <input type="checkbox" name="extra" value="3000" onchange="calcTotal()">
+                         Организация питания
+                        <span class="service-price">+3000 ₽</span>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="extra" value="5000" onchange="calcTotal()">
+                         Услуги аниматоров
+                        <span class="service-price">+5000 ₽</span>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="extra" value="4000" onchange="calcTotal()">
+                         Услуги ведущего
+                        <span class="service-price">+4000 ₽</span>
+                    </label>
+                    <label>
+                        <input type="checkbox" name="extra" value="2000" onchange="calcTotal()">
+                         Детское такси
+                        <span class="service-price">+2000 ₽</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Комментарий -->
+            <div class="info-box">
+                <h3> Комментарий</h3>
+                <textarea name="comment" rows="3" placeholder="Ваши пожелания..."></textarea>
+            </div>
+
+            <!-- Email -->
+            <div class="info-box">
+                <h3> Контактные данные</h3>
+                <label>Email:</label>
+                <input type="email" name="email" placeholder="example@mail.ru" required>
+            </div>
+
+            <!-- Итого -->
+            <div class="total">
+                <h3> Итого:</h3>
+                <div class="total-price"><span id="totalPrice">5000</span> ₽</div>
+            </div>
+
+            <!-- Кнопки -->
+            <div style="text-align: center;">
+                <button type="submit" class="btn"> Оформить бронирование</button>
+                <a href="seat.html" class="btn btn-gray">← Назад</a>
+            </div>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h3> Контакты</h3>
+                <p><a href="tel:88002223535">8 (800) 222-35-35</a></p>
+            </div>
+            <div>
+                <h3>Навигация</h3>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="index.html#promos">Акции</a></li>
+                    <li><a href="index.html#search">Поиск</a></li>
+                    <li><a href="booking.html">Бронирование</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Праздник в каждый дом</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+// Базовая цена зоны
+var basePrice = parseInt(sessionStorage.getItem('zonePrice')) || 5000;
+document.getElementById('basePrice').textContent = basePrice;
+
+// Подсчёт итога
+function calcTotal() {
+    var total = basePrice;
+    document.querySelectorAll('input[name="extra"]:checked').forEach(function(cb) {
+        total += parseInt(cb.value);
+    });
+    document.getElementById('totalPrice').textContent = total;
+}
+
+// Отправка формы
+function submitBooking(e) {
+    e.preventDefault();
+    var email = document.querySelector('[name=email]').value;
+    var total = document.getElementById('totalPrice').textContent;
+    
+    alert('✅ Бронирование оформлено!\n\nEmail: ' + email + '\nИтого: ' + total + ' ₽\n\nПодтверждение отправлено на почту.');
+    
+    setTimeout(function() {
+        window.location.href = 'index.html';
+    }, 1000);
+    
+    return false;
+}
+
+// Первичный расчёт
+calcTotal();
+</script>
+
+</body>
+</html>
